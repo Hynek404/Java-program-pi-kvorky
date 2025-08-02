@@ -35,7 +35,7 @@ public class Main {
         }
 
         if(index < 10) {
-            int x = (index + 2) % 3;
+            int x = (index - 1) % 3;
             int y = (index - 1) / 3;
               if((pole[y][x] != 'x') && (pole[y][x] != 'o')) {  // pole neni obsazene
                   pole[y][x] = znak;
